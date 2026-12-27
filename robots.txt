@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdalrahmanhshamseldin-cmd.github.io/sitemap.xml
