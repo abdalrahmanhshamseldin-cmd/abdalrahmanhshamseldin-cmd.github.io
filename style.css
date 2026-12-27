@@ -231,7 +231,7 @@ footer .logo{color:#fff}footer a{color:#cfe2e3}
 .thumb.sum b{font-size:24px;line-height:1;color:#f4d593}.thumb.sum span{font-size:12.5px;color:#cfe2e3;margin-top:4px}
 /* v6: signature logo, multi-page layout */
 .logo .wm{width:auto;height:46px;border-radius:0;box-shadow:none;color:var(--ink);overflow:visible}
-footer .logo img{height:52px;width:auto;display:block}
+footer .logo img{height:56px;width:auto;display:block}
 .explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
 .explore.two-up{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .xcard{position:relative;display:flex;flex-direction:column;gap:6px;padding:24px 56px 24px 24px;border-radius:20px;background:var(--card);box-shadow:var(--shadow);text-decoration:none;color:var(--ink);border:1px solid var(--line);transition:transform .3s,box-shadow .3s,border-color .3s}
@@ -269,3 +269,4 @@ nav a[aria-current=page].btn{box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 
   .contact.first{padding-top:56px}
   .xcard{padding:20px 54px 20px 20px}
 }
+.logo picture{display:block;line-height:0}
