@@ -45,3 +45,10 @@
     secs.forEach(s => so.observe(s));
   }
 }
+{
+  const chips = document.querySelectorAll(".chips button");
+  chips.forEach(b => b.onclick = () => {
+    chips.forEach(x => x.classList.toggle("on", x === b));
+    document.querySelectorAll("#camps .ccard").forEach(c => c.classList.toggle("hide", b.dataset.f !== "all" && c.dataset.p !== b.dataset.f));
+  });
+}
