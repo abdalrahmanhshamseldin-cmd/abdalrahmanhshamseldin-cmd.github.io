@@ -230,7 +230,7 @@ footer .logo{color:#fff}footer a{color:#cfe2e3}
 .thumb.sum div{background:var(--teal);color:#fff;padding:14px 16px;display:flex;flex-direction:column;justify-content:center}
 .thumb.sum b{font-size:24px;line-height:1;color:#f4d593}.thumb.sum span{font-size:12.5px;color:#cfe2e3;margin-top:4px}
 /* v6: signature logo, multi-page layout */
-.logo .wm{width:auto;height:46px;border-radius:0;box-shadow:none;color:var(--ink);overflow:visible}
+.logo .wm{width:auto;height:62px;border-radius:0;box-shadow:none;color:var(--ink);overflow:visible}
 footer .logo img{height:56px;width:auto;display:block}
 .explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
 .explore.two-up{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
@@ -262,7 +262,7 @@ nav a[aria-current=page].btn{box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 
   section{padding:64px 0}
   .phero{padding:104px 0 28px}
   section.tight{padding-top:24px}
-  .logo .wm{height:42px}
+  .logo .wm{height:58px}
   .band{padding:44px 0}
   .band .wrap{flex-direction:column;align-items:flex-start}
   .seeall .btn{flex:1 1 100%;justify-content:center}
