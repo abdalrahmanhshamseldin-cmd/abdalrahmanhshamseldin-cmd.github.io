@@ -12,7 +12,12 @@
 - Contact: WhatsApp +966 54 662 8241, abdalrahmanhshamseldin@gmail.com, https://www.linkedin.com/in/abdalrahman-shams-eldin
 
 ## Pages
-- [Profile](https://abdalrahmanhshamseldin-cmd.github.io/): about, results, experience, recommendations, certifications, FAQ
+- [Home](https://abdalrahmanhshamseldin-cmd.github.io/): overview, key numbers, featured projects, recommendations
+- [About](https://abdalrahmanhshamseldin-cmd.github.io/about.html): experience, skills, education, languages
+- [Projects](https://abdalrahmanhshamseldin-cmd.github.io/projects.html): all project case studies
+- [Campaign results](https://abdalrahmanhshamseldin-cmd.github.io/results.html): all campaign case studies with dashboards
+- [Certifications](https://abdalrahmanhshamseldin-cmd.github.io/certifications.html): all certifications
+- [Contact](https://abdalrahmanhshamseldin-cmd.github.io/contact.html): WhatsApp, email, CVs, FAQ
 - [Rama Group clinics](https://abdalrahmanhshamseldin-cmd.github.io/projects/rama-group-clinics.html): Patient acquisition for 3 clinics on Meta, Google and programmatic, with constant testing and budget moved to the best ads.
 - [Andalusia Health, 5 hospitals](https://abdalrahmanhshamseldin-cmd.github.io/projects/andalusia-health-hospitals.html): Integrated plans and media buying for patient acquisition and service lines across five hospitals.
 - [Mayam Aesthetics Clinics, Magrabi Group](https://abdalrahmanhshamseldin-cmd.github.io/projects/mayam-aesthetics-clinics.html): Full-funnel growth across marketing, the call center and clinic operations, with a KPI for every stage.
