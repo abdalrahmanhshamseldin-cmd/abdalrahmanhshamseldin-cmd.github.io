@@ -255,7 +255,7 @@ section.tight{padding-top:40px}
 .cgroups summary small{color:var(--soft);font-weight:600;margin-left:6px}
 .cgroups ul{margin:0 0 14px;padding:0 0 0 18px;color:var(--soft);font-size:14.5px}
 .cgroups li{padding:3px 0}
-.contact.first{padding-top:140px}
+.contact.first{margin-top:72px;padding-top:80px}
 nav a[aria-current=page].btn{box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 60%,transparent)}
 @media(max-width:900px){.three{grid-template-columns:minmax(0,1fr);gap:28px}}
 @media(max-width:600px){
@@ -266,6 +266,6 @@ nav a[aria-current=page].btn{box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 
   .band{padding:44px 0}
   .band .wrap{flex-direction:column;align-items:flex-start}
   .seeall .btn{flex:1 1 100%;justify-content:center}
-  .contact.first{padding-top:112px}
+  .contact.first{padding-top:56px}
   .xcard{padding:20px 54px 20px 20px}
 }
